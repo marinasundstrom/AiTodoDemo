@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="AiTodoDemo/AiTodoDemo.csproj" />
+  <Project Path="AiDocScannerDemo/AiDocScannerDemo.csproj" />
 </Solution>
